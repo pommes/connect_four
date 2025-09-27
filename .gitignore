@@ -1,0 +1,11 @@
+# Erlang/Elixir build artifacts
+/_build
+/deps
+/erl_crash.dump
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
